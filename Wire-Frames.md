@@ -1,17 +1,14 @@
 # Landing Page
 ![Landing Page-0a](https://user-images.githubusercontent.com/16549165/200907849-539df77b-50da-4d06-9078-00945ebf92bb.png)
 ![Landing Page-0b](https://user-images.githubusercontent.com/16549165/200907875-7cd5668b-a806-47dc-b182-d1c076a328e3.png)
+![Main-NavLink](https://user-images.githubusercontent.com/16549165/200907423-a227c107-68b5-44ca-ba71-58995b8c2d48.png)
 ![Home-NavLink](https://user-images.githubusercontent.com/16549165/200907831-d42a4240-4332-4734-9f37-47e4e557218e.png)
 ![LandingPage-Shop](https://user-images.githubusercontent.com/16549165/200907409-756cf41e-dc51-45ad-b170-79898bdee5b7.png)
 ![LandingPage-ContactUs](https://user-images.githubusercontent.com/16549165/200907956-24d2a0d9-fb1c-4621-9e9f-d272a4701a65.png)
 
-# Main NavLink
-![Main-NavLink](https://user-images.githubusercontent.com/16549165/200907423-a227c107-68b5-44ca-ba71-58995b8c2d48.png)
-
 # Portfolio
 ![Portfolio-NavLink](https://user-images.githubusercontent.com/16549165/200907503-31ac8dee-74fa-4384-a278-01f5522d074a.png)
 ![Portfolio](https://user-images.githubusercontent.com/16549165/200907439-feb4152b-10c9-4d2f-baed-3f9097381469.png)
-![Portfolio-0](https://user-images.githubusercontent.com/16549165/200907451-7849fc09-0227-416b-8a67-9dfb3cc8e6f5.png)
 ![Portfolio-1](https://user-images.githubusercontent.com/16549165/200907457-0d260aa6-5484-4980-aa0b-2bb03e104bb6.png)
 ![Portfolio-2](https://user-images.githubusercontent.com/16549165/200907484-96ae70e0-07d9-4031-a5a5-f96bf19a3a49.png)
 
