@@ -3,6 +3,7 @@
 ![Landing Page-0b](https://user-images.githubusercontent.com/16549165/200907875-7cd5668b-a806-47dc-b182-d1c076a328e3.png)
 ![Main-NavLink](https://user-images.githubusercontent.com/16549165/200907423-a227c107-68b5-44ca-ba71-58995b8c2d48.png)
 ![Home-NavLink](https://user-images.githubusercontent.com/16549165/200907831-d42a4240-4332-4734-9f37-47e4e557218e.png)
+![About Us](https://user-images.githubusercontent.com/16549165/200907624-261d2f98-0b00-4d87-a2b2-dbda02b751dd.png)
 ![LandingPage-Shop](https://user-images.githubusercontent.com/16549165/200907409-756cf41e-dc51-45ad-b170-79898bdee5b7.png)
 ![LandingPage-ContactUs](https://user-images.githubusercontent.com/16549165/200907956-24d2a0d9-fb1c-4621-9e9f-d272a4701a65.png)
 
@@ -23,7 +24,6 @@
 
 # About Us
 ![About-NavLink](https://user-images.githubusercontent.com/16549165/200907758-bb22b3f5-a35e-4f71-bc9a-2d0376611320.png)
-![About Us](https://user-images.githubusercontent.com/16549165/200907624-261d2f98-0b00-4d87-a2b2-dbda02b751dd.png)
 ![About Us-0](https://user-images.githubusercontent.com/16549165/200907638-14e3181c-6000-4433-8f0d-b3f431bf45e9.png)
 ![About Us-1a](https://user-images.githubusercontent.com/16549165/200907669-d83457ff-de9f-494b-9845-82a3b0ee7e58.png)
 ![About Us-1b](https://user-images.githubusercontent.com/16549165/200907702-7f55f8ff-cb62-466c-9e41-87bccacbd988.png)
