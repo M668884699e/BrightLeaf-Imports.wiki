@@ -26,9 +26,9 @@
 
 # About Us
 ![About-NavLink](https://user-images.githubusercontent.com/16549165/200907758-bb22b3f5-a35e-4f71-bc9a-2d0376611320.png)
-![About Us-1a](https://user-images.githubusercontent.com/16549165/200907669-d83457ff-de9f-494b-9845-82a3b0ee7e58.png)
 ![About Us-0](https://user-images.githubusercontent.com/16549165/200907638-14e3181c-6000-4433-8f0d-b3f431bf45e9.png)
 ![About Us-1b](https://user-images.githubusercontent.com/16549165/200907702-7f55f8ff-cb62-466c-9e41-87bccacbd988.png)
+![About Us-1a](https://user-images.githubusercontent.com/16549165/200907669-d83457ff-de9f-494b-9845-82a3b0ee7e58.png)
 
 # Contact Us
 ![Contact-NavLink](https://user-images.githubusercontent.com/16549165/200907819-1c592412-018a-4290-a077-c04354be0657.png)
