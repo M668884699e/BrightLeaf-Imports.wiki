@@ -1,1 +1,1 @@
-![Brightleaf Imports LLC](https://user-images.githubusercontent.com/16549165/200940268-6d60644c-26c7-4924-ad16-64ebaea1d36d.png)
+![Brightleaf Imports LLC](https://user-images.githubusercontent.com/16549165/200940400-64785fad-4645-4b3f-9fa2-97f951bf6264.png)
