@@ -1,4 +1,4 @@
-Welcome to the BrightLeaf-Imports wiki!
+Welcome to the Brightleaf Imports LLC wiki!
 
 [API Docs](https://github.com/pchawin40/BrightLeaf-Imports/wiki/API-Docs)
 
