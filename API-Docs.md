@@ -51,6 +51,8 @@
     * Get all of the available shopping carts
 * **GET** - /shopping-cart/:shoppingCartId
     * Get a shopping cart by id
+* **GET** - /shopping-cart/:shoppingCartId/total
+    * Get the total price of the current shopping cart
 * **POST** - /shopping-cart
     * Create a new shopping-cart
 * **PUT** - /shopping-cart/:shoppingCartId
