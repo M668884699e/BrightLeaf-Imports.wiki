@@ -6,6 +6,10 @@
 ![About Us](https://user-images.githubusercontent.com/16549165/200907624-261d2f98-0b00-4d87-a2b2-dbda02b751dd.png)
 ![LandingPage-Shop](https://user-images.githubusercontent.com/16549165/200907409-756cf41e-dc51-45ad-b170-79898bdee5b7.png)
 ![LandingPage-ContactUs](https://user-images.githubusercontent.com/16549165/200907956-24d2a0d9-fb1c-4621-9e9f-d272a4701a65.png)
+![About Us-2](https://user-images.githubusercontent.com/16549165/200907706-2e6d1dfc-6930-425f-a060-1ba4278854f1.png)
+![About Us-3](https://user-images.githubusercontent.com/16549165/200907719-aaed787d-e384-4097-8fb2-209c1086a77f.png)
+![About Us-4](https://user-images.githubusercontent.com/16549165/200907735-0916edfc-3a95-4e31-892e-9a509c02a6ff.png)
+![About Us-5](https://user-images.githubusercontent.com/16549165/200907745-84986fbd-5463-4901-847d-6f864b2e8b3b.png)
 
 # Portfolio
 ![Portfolio-NavLink](https://user-images.githubusercontent.com/16549165/200907503-31ac8dee-74fa-4384-a278-01f5522d074a.png)
@@ -24,13 +28,9 @@
 
 # About Us
 ![About-NavLink](https://user-images.githubusercontent.com/16549165/200907758-bb22b3f5-a35e-4f71-bc9a-2d0376611320.png)
-![About Us-0](https://user-images.githubusercontent.com/16549165/200907638-14e3181c-6000-4433-8f0d-b3f431bf45e9.png)
 ![About Us-1a](https://user-images.githubusercontent.com/16549165/200907669-d83457ff-de9f-494b-9845-82a3b0ee7e58.png)
+![About Us-0](https://user-images.githubusercontent.com/16549165/200907638-14e3181c-6000-4433-8f0d-b3f431bf45e9.png)
 ![About Us-1b](https://user-images.githubusercontent.com/16549165/200907702-7f55f8ff-cb62-466c-9e41-87bccacbd988.png)
-![About Us-2](https://user-images.githubusercontent.com/16549165/200907706-2e6d1dfc-6930-425f-a060-1ba4278854f1.png)
-![About Us-3](https://user-images.githubusercontent.com/16549165/200907719-aaed787d-e384-4097-8fb2-209c1086a77f.png)
-![About Us-4](https://user-images.githubusercontent.com/16549165/200907735-0916edfc-3a95-4e31-892e-9a509c02a6ff.png)
-![About Us-5](https://user-images.githubusercontent.com/16549165/200907745-84986fbd-5463-4901-847d-6f864b2e8b3b.png)
 
 # Contact Us
 ![Contact-NavLink](https://user-images.githubusercontent.com/16549165/200907819-1c592412-018a-4290-a077-c04354be0657.png)
