@@ -8,7 +8,6 @@
 ![About Us-3](https://user-images.githubusercontent.com/16549165/200907719-aaed787d-e384-4097-8fb2-209c1086a77f.png)
 ![About Us-4](https://user-images.githubusercontent.com/16549165/200907735-0916edfc-3a95-4e31-892e-9a509c02a6ff.png)
 ![About Us-5](https://user-images.githubusercontent.com/16549165/200907745-84986fbd-5463-4901-847d-6f864b2e8b3b.png)
-![LandingPage-Shop](https://user-images.githubusercontent.com/16549165/200907409-756cf41e-dc51-45ad-b170-79898bdee5b7.png)
 ![LandingPage-ContactUs](https://user-images.githubusercontent.com/16549165/200907956-24d2a0d9-fb1c-4621-9e9f-d272a4701a65.png)
 ![Footer](https://user-images.githubusercontent.com/16549165/200907829-bc883671-b670-4f62-a4ee-6783ee90b43f.png)
 
