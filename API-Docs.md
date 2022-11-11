@@ -1,73 +1,73 @@
 ## Users
-* **GET** - /authenticate
+* **GET** - /api/authenticate
     * Verify user authentication
-* **GET** - /unauthorized
+* **GET** - /api/unauthorized
     * Respond user as unauthorized
-* **GET** - /users
+* **GET** - /api/users
     * Get all users
-* **GET** - /users/current
+* **GET** - /api/users/current
     * Get user by id
-* **GET** - /users/reviews
+* **GET** - /api/users/reviews
     * Get all reviews by the current user
-* **GET** - /users/shopping-cart
+* **GET** - /api/users/shopping-cart
     * Get all items in the shopping cart of the current user
-* **GET** - /users/logout
+* **GET** - /api/users/logout
     * Log out of the current user
-* **POST** - /users/login
+* **POST** - /api/users/login
     * Log into the existing user
-* **POST** - /users/signup
+* **POST** - /api/users/signup
     * Create a new user 
-* **PUT** - /users
+* **PUT** - /api/users
     * Update user information (username, first/last name, email, role, etc.)
-* **DELETE** - /users
+* **DELETE** - /api/users
     * Delete user
 
 ## Images
-* **GET** - /images
+* **GET** - /api/images
     * Get all of available images
-* **GET** - /images/:imageId
+* **GET** - /api/images/:imageId
     * Get image by id
-* **POST** - /images
+* **POST** - /api/images
     * Create new image
-* **PUT** - /images/:imageId
+* **PUT** - /api/images/:imageId
     * Update image by id
-* **DELETE** - /images/:imageId
+* **DELETE** - /api/images/:imageId
     * Delete image by id
 
 ## Reviews
-* **GET** - /reviews
+* **GET** - /api/reviews
     * Get all of the available reviews
-* **GET** - /reviews/:reviewId
+* **GET** - /api/reviews/:reviewId
     * Get review by id
-* **POST** - /reviews
+* **POST** - /api/reviews
     * Create a new review
-* **PUT** - /reviews/:reviewId
+* **PUT** - /api/reviews/:reviewId
     * Update review by id
-* **DELETE** - /reviews/:reviewId
+* **DELETE** - /api/reviews/:reviewId
     * Delete review by id
 
 ## Shopping Cart
-* **GET** - /shopping-cart
+* **GET** - /api/shopping-carts
     * Get all of the available shopping carts
-* **GET** - /shopping-cart/:shoppingCartId
+* **GET** - /api/shopping-carts/:shoppingCartId
     * Get a shopping cart by id
-* **GET** - /shopping-cart/:shoppingCartId/total
+* **GET** - /api/shopping-carts/:shoppingCartId/total
     * Get the total price of the current shopping cart
-* **POST** - /shopping-cart
+* **POST** - /api/shopping-carts
     * Create a new shopping-cart
-* **PUT** - /shopping-cart/:shoppingCartId
+* **PUT** - /api/shopping-carts/:shoppingCartId
     * Update shopping cart by id
-* **DELETE** - /shopping-cart/:shoppingCartId
+* **DELETE** - /api/shopping-carts/:shoppingCartId
     * Delete shopping cart by id
 
 ## Products
-* **GET** - /products
+* **GET** - /api/products
     * Get all of the available products
-* **GET** - /products/:productId
+* **GET** - /api/products/:productId
     * Get product by id
-* **POST** - /products
+* **POST** - /api/products
     * Create a new product
-* **PUT** - /products/:productId
+* **PUT** - /api/products/:productId
     * Update products by id
-* **DELETE** - /products/:productId
+* **DELETE** - /api/products/:productId
     * Delete product by id
