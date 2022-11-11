@@ -51,6 +51,8 @@
     * Get all of the available shopping carts
 * **GET** - /api/shopping-carts/:shoppingCartId
     * Get a shopping cart by id
+* **GET** - /api/shopping-carts/:shoppingCartId/products
+    * Get all product that belong to a shopping cart by id
 * **GET** - /api/shopping-carts/:shoppingCartId/total
     * Get the total price of the current shopping cart
 * **POST** - /api/shopping-carts
