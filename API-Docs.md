@@ -25,6 +25,8 @@
 ## Images
 * **GET** - /api/images
     * Get all of available images
+* **GET** - /api/images/search (usage example: api/images/?search=Product)
+    * Get all of available images | by search arguments
 * **GET** - /api/images/:imageId
     * Get image by id
 * **POST** - /api/images
