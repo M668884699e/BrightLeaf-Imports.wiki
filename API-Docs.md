@@ -76,7 +76,7 @@
 * **DELETE** - /api/products/:productId
     * Delete product by id
 
-## Products Users
+## Product Users
 * **GET** - /api/product_users
     * Get all of the available product_users
 * **POST** - /api/product_users
