@@ -14,10 +14,16 @@
 * **C**reate - Create a shopping cart
 * **R**ead  - Read what is in the shopping cart
 * **U**pdate - Editing what is in the shopping cart and toggling quantity and price as needed
-* **D**elete - Delete existing cart
+* **D**elete - Delete existing cart (if any)
 
 ## 4. Products
 * **C**reate - Create products, new or old
 * **R**ead - View and read product description, quantity, price, and name
 * **U**pdate - Editing product description, quantity in inventory, and price adjustment
 * **D**elete - Delete existing products (if any)
+
+## 5. Addresses
+* **C**reate - Create addresses
+* **R**ead - View and read addresses of users
+* **U**pdate - Editing user addresses
+* **D**elete - Delete existing addresses (if any)
