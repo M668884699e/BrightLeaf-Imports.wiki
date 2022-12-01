@@ -85,3 +85,24 @@
     * As a logged-in client, I want to be able to delete a product of my choosing
     * Acceptance Criteria: I should be able to...
         * Click a button that lets me delete my product
+
+## 5. Addresses
+* CREATE
+    * As a logged-in user, I would like to be able to create a new address to use as my shipping destination
+    * Acceptance Criteria: I should be able to…
+        * Create a new address
+
+* READ
+    * As a logged-in customer, I want to read all of my given addresses
+    * Acceptance Criteria: I should be able to…
+        * Read addresses in chronological order
+
+* UPDATE
+    * As a logged-in customer, I want to update my existing address(es)
+        * Acceptance Criteria: I should be able to...
+        * Update my existing address(es)
+
+* DELETE
+    * As a logged-in customer, I want to be able to delete my address
+    * Acceptance Criteria: I should be able to...
+        * Click a button that lets me delete my own address
