@@ -75,3 +75,13 @@
     * Update products by id
 * **DELETE** - /api/products/:productId
     * Delete product by id
+
+## Products Users
+* **GET** - /api/product_users
+    * Get all of the available product_users
+* **POST** - /api/product_users
+    * Create a new product user
+* **PUT** - /api/product_users/:productUserId
+    * Update products user by id
+* **DELETE** - /api/product_users/:productUserId
+    * Delete product user by id
