@@ -11,6 +11,8 @@
     * Get all reviews by the current user
 * **GET** - /api/users/shopping-cart
     * Get all items in the shopping cart of the current user
+* **GET** - /api/users/addresses
+    * Get all addresses by the current user
 * **GET** - /api/users/logout
     * Log out of the current user
 * **POST** - /api/users/login
@@ -85,3 +87,13 @@
     * Update products user by id
 * **DELETE** - /api/product_users/:productUserId
     * Delete product user by id
+
+## Addresses
+* **GET** - /api/addresses
+    * Get all of the available addresses
+* **POST** - /api/addresses
+    * Create a new address
+* **PUT** - /api/addresses/:addressId
+    * Update address by id
+* **DELETE** - /api/addresses/:addressId
+    * Delete address by id
