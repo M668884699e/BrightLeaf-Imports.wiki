@@ -67,6 +67,8 @@
     * Get all of the available products
 * **GET** - /api/products/:productId
     * Get product by id
+* **GET** - /api/products/:productId/users
+    * Get all users that are connected to products
 * **POST** - /api/products
     * Create a new product
 * **PUT** - /api/products/:productId
